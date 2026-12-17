@@ -1,0 +1,4 @@
+alice@gmail.com
+bob@yahoo.com
+charlie123@outlook.com
+support@example.org
